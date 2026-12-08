@@ -38,9 +38,28 @@ header h1{font-size:18px;margin:0;white-space:nowrap}header select{padding:9px;b
 #zc{flex:1;overflow:auto;display:flex;cursor:grab;touch-action:pan-x pan-y pinch-zoom}#zc.drag{cursor:grabbing}#zi{margin:auto;display:block;max-width:none;user-select:none;-webkit-user-drag:none;background:#fff}
 .lupa{position:absolute;right:10px;bottom:10px;background:#fffd;border:1px solid var(--line);border-radius:20px;padding:7px 12px;font-size:13px;cursor:pointer}.ph img{cursor:zoom-in}
 @media(max-width:760px){.mbox{grid-template-columns:1fr;grid-template-rows:42% 58%;height:94vh}}
+#xmas{max-width:1300px;margin:14px auto 0;padding:0 16px}
+#xmas[hidden]{display:none}
+.xhead{text-align:center;color:#fff;border-radius:14px;padding:18px 14px;background:radial-gradient(circle at 20% 0,#2e7d32 0,#14532d 45%,#7f1d1d 100%);border:2px solid #d4af37;box-shadow:0 4px 14px #0002}
+.xt{font-size:clamp(20px,4.6vw,34px);font-weight:800;letter-spacing:1px;color:#ffe08a;text-shadow:0 2px 4px #0006}
+.xs{font-size:clamp(14px,2.6vw,18px);margin-top:4px}.xu{margin-top:8px;display:inline-block;background:#ffffff22;border:1px solid #ffe08a88;border-radius:20px;padding:5px 14px;font-size:clamp(12px,2.4vw,15px)}.xu b{color:#ffe08a}
+.xgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px;padding:16px 0 4px}
+.xc{position:relative;background:#fff;border:2px solid #d4af37;border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.xc img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;background:#eee;cursor:zoom-in}
+.xc.in{box-shadow:0 0 0 3px #2e7d3255;border-color:#2e7d32}
+.xone{position:absolute;top:8px;right:8px;background:#b3304f;color:#fff;font-size:11px;font-weight:700;padding:3px 8px;border-radius:12px;box-shadow:0 1px 4px #0004}
+.xb{padding:9px 11px;display:flex;flex-direction:column;gap:5px}.xtt{font-size:13px;font-weight:600;min-height:34px}
+.xpr{display:flex;gap:8px;align-items:baseline}.xpr s{color:#999;font-size:12px}.xpr b{font-size:19px;color:#b3304f}
+.xbtn{background:#2e7d32;color:#fff;border:0;border-radius:8px;padding:9px;font-size:14px;cursor:pointer;font-weight:600}.xc.in .xbtn{background:#fff;color:#2e7d32;border:1px solid #2e7d32}
+.xc.sold img{filter:grayscale(1) opacity(.5)}.xc.sold{border-color:#bbb;background:#f1f1f1}.xc.sold .xtt,.xc.sold .xpr b{color:#888}.xc.sold .xpr s{display:none}
+.xc.sold .xbtn{background:#ccc;color:#666;cursor:not-allowed}
+.xrib{position:absolute;left:50%;top:38%;transform:translate(-50%,-50%) rotate(-14deg);background:#333d;color:#fff;font-weight:800;letter-spacing:2px;font-size:clamp(17px,3vw,22px);padding:6px 22px;border-radius:6px;border:2px solid #fff;pointer-events:none}
+#xtoast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%);background:#222;color:#fff;padding:11px 18px;border-radius:10px;z-index:60;font-size:14px;max-width:90%;display:none;text-align:center}
 </style></head><body>
 <div class="hero"><div class="lg"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4577a"/><stop offset="1" stop-color="#8e1f45"/></linearGradient></defs><circle cx="50" cy="50" r="48" fill="url(#lg)"/><circle cx="50" cy="50" r="43" fill="none" stroke="#f3d9a4" stroke-width="1.6"/><path d="M68 29 A27 27 0 1 0 68 71" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M63 40 C57 31 41 33 43 43 C45 52 61 49 61 58 C61 68 45 70 38 61" fill="none" stroke="#f3d9a4" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><div class="hi"><div class="nm">CariSan Cosmética</div><div class="sb">Revendedora: Avon / Amodil / Natura</div><a class="wa" href="https://wa.me/5493416949379" target="_blank" rel="noopener">WhatsApp 3416949379</a></div></div>
 <header><h1 class="mini"><span class="lg2"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><linearGradient id="lg3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d4577a"/><stop offset="1" stop-color="#8e1f45"/></linearGradient></defs><circle cx="50" cy="50" r="48" fill="url(#lg3)"/><circle cx="50" cy="50" r="43" fill="none" stroke="#f3d9a4" stroke-width="1.6"/><path d="M68 29 A27 27 0 1 0 68 71" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M63 40 C57 31 41 33 43 43 C45 52 61 49 61 58 C61 68 45 70 38 61" fill="none" stroke="#f3d9a4" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span></h1><select id="emp"><option value="">Todas las empresas</option></select><input id="q" placeholder="Buscar producto, color, tamaño o código…"><button id="cartbtn">🛒 Carrito (<span id="cnt">0</span>)</button></header>
+<section id="xmas"><div class="xhead"><div class="xt">🎄 SÚPER OFERTAS DE NAVIDAD 🎄</div><div class="xs">Elegí tus regalos para estas Navidades y aprovechá estas súper ofertas</div><div class="xu">⭐ Disponibles al momento · <b>¡una única unidad de cada uno!</b> · Quedan <b id="xleft">21</b> de 21</div></div><div class="xgrid" id="xgrid"></div></section>
+<div id="xtoast"></div>
 <div class="grid" id="grid"></div>
 <div id="modal" onclick="if(event.target===this)closeM()"><button class="mx" onclick="closeM()">✕</button><div class="mbox" id="mbox"></div></div>
 <div id="zoom"><div class="zbar"><button onclick="zpage(-1)">‹ Pág. anterior</button><button onclick="zs(-1)">−</button><span id="zl">100%</span><button onclick="zs(1)">+</button><button onclick="zs(0)">Ajustar</button><button onclick="zpage(1)">Pág. siguiente ›</button><button onclick="closeZ()">✕ Cerrar</button></div><div id="zc"><img id="zi" alt=""></div></div>
@@ -125,5 +144,42 @@ $("#cli").addEventListener("input",updSend);
 $("#copy").onclick=async()=>{if(!Object.keys(cart).length)return;try{await navigator.clipboard.writeText(buildMsg().replace(/\*/g,""));$("#cmsg").textContent="Pedido copiado. Pegalo en WhatsApp."}catch(e){$("#cmsg").textContent="No se pudo copiar automáticamente."}};
 [...new Set(GROUPS.map(g=>g.emp))].forEach(e=>{const o=document.createElement("option");o.value=o.textContent=e;$("#emp").appendChild(o)});
 $("#emp").onchange=render;$("#q").oninput=render;$("#cartbtn").onclick=toggle;
+/* ===== Súper ofertas de Navidad (unidad única) ===== */
+const XM=[{"id": "X01", "title": "Avon Attraction For Him Eau de Toilette 75 ml", "desc": "Perfume para él · 25% de descuento", "price": 45900, "regular": 61200}, {"id": "X02", "title": "Amodil Ceramidas Acondicionador nutritivo 300 ml", "desc": "Para todo tipo de cabello · brillo radiante", "price": 3900, "regular": 0}, {"id": "X03", "title": "Amodil Íntimo Gel Frutilla", "desc": "Hipoalergénico · no mancha, respeta el pH fisiológico, no afecta el látex", "price": 4999, "regular": 0}, {"id": "X04", "title": "Amodil Bloom Season Body Splash con glitters 150 ml", "desc": "Glow Edition · destellos y brillo glow", "price": 11900, "regular": 0}, {"id": "X05", "title": "Amodil Íntimo Jabón líquido con hialurónico y caléndula 190 ml", "desc": "Higieniza, hidrata y protege", "price": 7900, "regular": 0}, {"id": "X06", "title": "Avon Foot Works Gel revitalizante para pies y piernas 150 g", "desc": "Con aceite de menta", "price": 7900, "regular": 0}, {"id": "X07", "title": "Avon Black Suede Secret Eau de Toilette 100 ml", "desc": "Perfume · 20% de descuento", "price": 24400, "regular": 30500}, {"id": "X08", "title": "Avon Black Suede Intense Eau de Toilette 100 ml", "desc": "Perfume · 20% de descuento", "price": 24400, "regular": 30500}, {"id": "X09", "title": "Avon Care Baby Calming Jabón líquido 200 ml", "desc": "De la cabeza a los pies · sueño tranquilo · probado por pediatras", "price": 9900, "regular": 0}, {"id": "X10", "title": "Amodil Savia Spray capilar ultra reparador", "desc": "Con pantenol, aceite de argán y aloe vera", "price": 4000, "regular": 0}, {"id": "X11", "title": "Avon Individual Blue Desodorante roll-on 50 ml", "desc": "Antitranspirante", "price": 3500, "regular": 0}, {"id": "X12", "title": "Avon Sweet Honesty Desodorante roll-on 50 ml", "desc": "Antitranspirante", "price": 3500, "regular": 0}, {"id": "X13", "title": "Avon Wild Country Colonia refrescante 150 ml", "desc": "Est. 1967", "price": 4500, "regular": 0}, {"id": "X14", "title": "Amodil Uomo Tannat Deocolonia", "desc": "Para él", "price": 5900, "regular": 0}, {"id": "X15", "title": "Amodil Men Season Deocolonia", "desc": "Para él", "price": 5900, "regular": 0}, {"id": "X16", "title": "Avon Care Derma Restauración Loción corporal 400 ml", "desc": "Con ácido hialurónico · 48 h de humectación · piel seca a extra seca", "price": 10900, "regular": 12500}, {"id": "X17", "title": "Amodil Nordic Mist Parfum 100 ml", "desc": "Perfume · 25% de descuento", "price": 32250, "regular": 43000}, {"id": "X18", "title": "Amodil Fonte Verde Parfum", "desc": "Perfume · 20% de descuento", "price": 36000, "regular": 0}, {"id": "X19", "title": "Avon 300 km/h Quantum Eau de Toilette 100 ml", "desc": "Perfume para él", "price": 24900, "regular": 0}, {"id": "X20", "title": "Avon 300 km/h Max Turbo Eau de Toilette 100 ml", "desc": "Perfume para él", "price": 24900, "regular": 0}, {"id": "X21", "title": "Avon 300 km/h Boost Eau de Toilette 100 ml", "desc": "Perfume", "price": 22500, "regular": 0}],XAPI="https://script.google.com/macros/s/AKfycbxwQaMcrGmUDSBf3Mbxed1gTnZFRpta7K6an0jc2byHBFpqtoY3ym0TgwVuL3Gx0UTS/exec";
+XM.forEach(x=>DATA.push({id:x.id,title:x.title,desc:x.desc,codes:[],variants:[{code:"",label:"",pts:""}],price:x.price,regular:x.regular,points:0,pnote:"",page:0,review:false,emp:"NAVIDAD",cat:"",xmas:1}));
+const xl=k=>{try{return JSON.parse(localStorage.getItem(k)||"{}")}catch(e){return{}}},xs=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let XS=XAPI?{}:xl("xmas_estado"),MINE=xl("xmas_mine"),xsending=false;
+const xkey=id=>id+"|0",xinc=id=>!!cart[xkey(id)];
+function xtoast(m){const t=$("#xtoast");t.textContent=m;t.style.display="block";clearTimeout(xtoast.h);xtoast.h=setTimeout(()=>t.style.display="none",5000)}
+function xrender(){const sec=$("#xmas");sec.hidden=!!($("#q").value.trim()||$("#emp").value);if(sec.hidden)return;
+ $("#xleft").textContent=XM.filter(x=>!XS[x.id]).length;
+ $("#xgrid").innerHTML=XM.map((x,i)=>{const st=XS[x.id],inn=xinc(x.id),n=String(i+1).padStart(2,"0");
+  return`<div class="xc ${st?"sold":""} ${inn?"in":""}"><img loading="lazy" src="navidad/${n}.jpg" alt="${x.title}" onclick="xzoom(${i})">${st?`<div class="xrib">${st==="Vendido"?"VENDIDO":"RESERVADO"}</div>`:'<div class="xone">ÚNICA UNIDAD</div>'}
+  <div class="xb"><div class="xtt">${x.title}</div><div class="xpr">${x.regular?`<s>${money(x.regular)}</s>`:""}<b>${money(x.price)}</b></div>
+  <button class="xbtn" ${st?"disabled":""} onclick="xtoggle('${x.id}')">${st?"No disponible":inn?"✓ En tu pedido · Quitar":"Lo quiero 🎁"}</button></div></div>`}).join("")}
+function xtoggle(id){if(XS[id])return;if(xinc(id))chg(xkey(id),-1);else{add(id,0,1);xtoast("Agregado a tu pedido. Es unidad única: enviá el pedido para reservarlo.")}}
+function xzoom(i){curG=-1;$("#zi").src="navidad/hd/"+String(i+1).padStart(2,"0")+".jpg";zi=0;$("#zoom").classList.add("open");setTimeout(()=>zapply(false),30)}
+const _xs=save;save=function(){_xs();xrender()};
+const _xc=chg;chg=function(k,d){if(k[0]==="X"&&d>0)return;_xc(k,d)};
+const _xz=zpage;zpage=function(d){if(curG<0)return;_xz(d)};
+function xprune(){let gone=[];Object.keys(cart).forEach(k=>{if(k[0]==="X"){const id=k.split("|")[0];if(XS[id]&&!MINE[id]){delete cart[k];gone.push(byId(id).title)}}});
+ if(gone.length){persist();render();renderCart();xtoast("Ya no está disponible: "+gone.join(", "))}}
+async function xfetch(){if(!XAPI)return;try{const r=await fetch(XAPI+"?action=estado&t="+Date.now());const j=await r.json();if(j&&j.estado){XS=j.estado;xprune();xrender()}}catch(e){}}
+async function xreserve(ids){const c=new AbortController(),t=setTimeout(()=>c.abort(),7000);
+ try{const r=await fetch(XAPI,{method:"POST",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({action:"reservar",ids,cliente:$("#cli").value,pedido:buildMsg()}),signal:c.signal});return await r.json()}finally{clearTimeout(t)}}
+async function xfinish(){ // devuelve true si se puede seguir
+ const ks=Object.keys(cart).filter(k=>k[0]==="X");if(!ks.length)return true;const ids=ks.map(k=>k.split("|")[0]);let res=null;
+ if(XAPI){try{res=await xreserve(ids)}catch(e){res=null}}
+ if(res&&res.estado)XS=res.estado;
+ if(res&&res.rechazados&&res.rechazados.length){res.rechazados.forEach(id=>{delete cart[xkey(id)]});persist();render();renderCart();
+  xtoast("Ups, alguien se te adelantó: "+res.rechazados.map(id=>byId(id).title).join(", ")+". Revisá tu pedido y volvé a enviarlo.");return false}
+ ids.forEach(id=>{XS[id]=XS[id]||"Reservado";MINE[id]=1;delete cart[xkey(id)]});
+ if(!XAPI)xs("xmas_estado",XS);xs("xmas_mine",MINE);persist();render();renderCart();return true}
+$("#send").addEventListener("click",async e=>{if(!Object.keys(cart).some(k=>k[0]==="X"))return;e.preventDefault();if(xsending)return;xsending=true;
+ const url=$("#send").href;try{if(await xfinish())location.href=url}finally{xsending=false}});
+$("#copy").addEventListener("click",()=>{if(Object.keys(cart).some(k=>k[0]==="X"))setTimeout(()=>xfinish(),400)});
+$("#emp").addEventListener("change",xrender);$("#q").addEventListener("input",xrender);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)xfetch()});setInterval(xfetch,45000);xfetch();
+
 render();renderCart();
 </script></body></html>
